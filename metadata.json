@@ -1,0 +1,6 @@
+{
+  "name": "Labo Sous-Réseaux IPv4",
+  "description": "Solveur pédagogique interactif et outil Python 3 local pour le découpage en sous-réseaux IPv4 (FLSM et VLSM).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
